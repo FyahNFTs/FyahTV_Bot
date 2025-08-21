@@ -1,0 +1,3 @@
+mtelethon
+discord.py
+python-dotenv
